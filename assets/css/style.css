@@ -1,0 +1,176 @@
+/* 🌸 Estilo general */
+body {
+  background: linear-gradient(180deg, #fff0f7 0%, #ffe6f0 100%);
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  color: #5b2a4c;
+  margin: 0;
+  padding: 0;
+}
+
+/* 🌷 Header */
+header {
+  background: linear-gradient(90deg, #ff8fb1 0%, #ff4f91 100%);
+  color: #fff;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.15);
+  box-shadow: 0 3px 10px rgba(255, 105, 180, 0.3);
+}
+header h1 {
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+header p {
+  font-size: 0.95rem;
+  opacity: 0.95;
+}
+
+/* 💕 Filtro */
+section.text-center label {
+  color: #ff4f91;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+#filtroTipo {
+  border-radius: 12px;
+  border: 2px solid #ff8fb1;
+  padding: 8px 12px;
+  font-weight: 500;
+  background-color: #fffafc;
+  color: #5b2a4c;
+  transition: all 0.3s ease;
+}
+
+#filtroTipo:focus {
+  border-color: #ff4f91;
+  box-shadow: 0 0 6px rgba(255, 79, 145, 0.4);
+}
+
+#btnFiltrar {
+  border-radius: 12px;
+  background-color: #ff6fa8;
+  border: none;
+  color: white;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 3px 10px rgba(255, 105, 180, 0.4);
+  transition: all 0.3s ease;
+}
+
+#btnFiltrar:hover {
+  background-color: #ff4f91;
+  transform: scale(1.05);
+}
+
+/* 🍓 Tarjetas */
+.card {
+  border: none;
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: #fff;
+  transition: transform 0.25s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 79, 145, 0.1);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 25px rgba(255, 79, 145, 0.2);
+}
+
+.card-img-top {
+  border-bottom: 3px solid #ff8fb1;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card-title {
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: #d63384;
+}
+
+.btn-outline-danger {
+  border: 2px solid #ff8fb1;
+  color: #d63384;
+  background-color: #fff;
+  border-radius: 12px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-danger:hover {
+  background-color: #ff8fb1;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* 🌺 Modal */
+.modal-content {
+  border-radius: 20px;
+  overflow: hidden;
+  border: none;
+  box-shadow: 0 0 15px rgba(255, 79, 145, 0.3);
+}
+
+.modal-header {
+  background: linear-gradient(90deg, #ff6fa8, #ff4f91);
+  color: white;
+}
+
+.modal-body img {
+  border: 3px solid #ff8fb1;
+  border-radius: 15px;
+}
+
+.modal-body p {
+  margin-bottom: 0.6rem;
+  color: #5b2a4c;
+}
+
+.modal-body h6 {
+  color: #d63384;
+  font-weight: 600;
+}
+
+/* 🌸 Footer */
+footer {
+  background-color: #fff0f7;
+  color: #b34078;
+  font-size: 0.9rem;
+  letter-spacing: 0.4px;
+  box-shadow: 0 -1px 6px rgba(255, 105, 180, 0.1);
+}
+
+footer a {
+  color: #ff4f91;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ✨ Animaciones  */
+button, select, .card, .modal-content {
+  transition: all 0.3s ease-in-out;
+}
+
+/* 💖 Responsivo */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.6rem;
+  }
+
+  .card-img-top {
+    height: 180px;
+  }
+
+  #filtroTipo {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+
+  #btnFiltrar {
+    width: 100%;
+  }
+}
